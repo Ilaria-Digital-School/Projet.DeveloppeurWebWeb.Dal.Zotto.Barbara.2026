@@ -1,0 +1,174 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page login */
+.bodyLog {
+    width: 100%;
+    height: 100vh;
+}
+
+.mainlog {
+    width: 400px;
+    height: 800px;
+    margin: 0 auto;
+    border-radius: 15px;
+    box-shadow: 0px 5px 5px #bbbbbb;
+    display: flex;
+    flex-direction: column;  
+    align-items: center;
+
+}
+.mainlog header{
+    align-self: flex-start;
+    margin-left: 10px;
+}
+
+.h1log {
+    
+    font-size: 32px;
+    font-weight: 900;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 10px;
+    margin-top: 25px
+}
+
+.mainSectionLog {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+        
+}
+.infolog fieldset{
+    
+    border: solid 1px black;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    height: 50px;
+}
+
+.formulairelog {
+    width: 90%;    
+}
+
+.formulairelog legend {
+    margin-left: 15px ;
+    padding: 0 5px;
+}
+
+.formulairelog input{
+    width: 100%;
+    height: 100%;
+    border-radius: 0 0 4px 4px;
+    border: none;
+    outline: none;
+    padding: 0 10px;
+}
+
+.formlink{
+    margin-bottom: 10px;
+}
+
+.mainSectionLog a {
+    
+    margin-left: 5px;
+    padding-bottom: 20px;
+    text-decoration: none;
+    color: gray;
+}
+
+.mainSectionLog button {
+    margin-top: 30px;
+    margin-bottom: 10px ;
+    width: 100%;
+    height: 45px;
+    font-size: 16px;
+    border: none;
+    border-radius: 7px;
+    background-color: rgb(74, 74, 192);
+    color: white;
+    text-align: center;
+}
+
+.logtransition{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-top: 30px;
+    padding-bottom: 10px;
+}
+
+.logtransition span{
+    padding: 0 15px;
+    color: #1f1f1f;
+}
+
+.logtransition hr{
+    flex: 1;
+    width: 145px;
+    border: none;
+    border-top: 1px solid  #383838;
+}
+
+.Sectionliens {
+    width: 100%;
+    height: 170px;  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+   
+}
+
+.liens {
+    width: 90%;
+    height: 40px;
+    border: 1px solid black;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.liens a {
+   
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.logfooter {
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+}
+.logfooter a {
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 18px;
+    color: black;
+}
+ /* est ce smart de le foutre dans un footer ?
+.logfooter div {
+    margin: 0 auto;
+} */
+
+// fin page log in 
+
+// Fenetre pop up 
