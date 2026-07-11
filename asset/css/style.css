@@ -70,9 +70,6 @@
     padding: 0 10px;
 }
 
-.formlink{
-    margin-bottom: 10px;
-}
 
 .mainSectionLog a {
     
@@ -169,6 +166,169 @@
     margin: 0 auto;
 } */
 
-// fin page log in 
+/* fin page log in */
 
-// Fenetre pop up 
+/* Fenetre pop up */
+
+
+.Topup {
+    width: 100%;
+    height: 100vh;
+}
+.topupcont {
+    width: 400px;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 15px;
+    box-shadow: 0px 5px 5px #bbbbbb;
+    position: relative;
+   
+
+}
+.headTop {
+    width: 100%;
+    height: auto;    
+    background: linear-gradient(135deg, #241683, #4b3fb0);
+    padding: 50px 20px 80px;
+    color: white;
+    border-radius: 0 0 50% 50% / 0 0 60px 60px;
+}
+.head-contenaire {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    top:0;
+
+
+}
+
+.head-contenaire a {
+    align-self: center;
+    font-size: 20px;
+}
+
+.head-contenaire h1 {
+    font-size: 24px;
+    margin: 2% 30%; /*vérifier si viable sur d'autre dimension*/
+}
+
+.Topmain{
+    width: 90%;
+    height: 100px;
+    margin-top: 10px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    position: absolute;
+    top: 7%;
+}
+
+.balance-contenaire {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 10px 10px 5px 10px;
+}
+
+.balance-contenaire h2{
+    font-size: 18px;
+
+}
+
+.balance-contenaire span {
+    font-weight: 900;
+}
+
+
+.formulaire-top {
+    width: 90%;
+    border: solid 1px black;
+    border-radius: 4px;
+    margin: 0 auto;
+    height: 50px;    
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.formulaire-top i {
+    margin-right: 10px;
+    margin-top: 5px;
+}
+    
+.formulaire-top legend {
+
+    margin-right: 10px;
+    margin-left: 15px ;
+    padding: 0 5px;
+}
+
+.formulaire-top input{
+    width: 100%;
+    height: 100%;
+    border-radius: 0 0 4px 4px;
+    border: none;
+    outline: none;
+    padding: 0 10px;
+    margin-bottom: 10px;
+}
+
+.AmountMoney {
+    width: 100%;
+    height: auto;
+}
+
+.AmountMoney h2 {
+    margin: 100px 0 5px 10px;
+  
+}
+
+.gridTop {
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(25px, 1fr));
+    grid-template-rows: repeat(2, minmax(25px, 50px));
+    gap: 10px;
+    padding: 0 10px;
+}
+
+.boxgrid {
+    
+    background-color: #d3d3d3;
+    color: #030303;
+    box-shadow: 5px 5px 8px rgba(32, 32, 32, 0.3);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footertop {
+    width: 100%;
+    height: 50px;
+}
+
+.topbtn {
+    margin-top: 30px;
+    margin-bottom: 10px ;
+    width: 90%;
+    height: 45px;
+    font-size: 16px;
+    border: none;
+    border-radius: 7px;
+    background-color: rgb(74, 74, 192);
+    color: white;
+    text-align: center;
+    position: absolute;
+    left: 5%;
+    bottom: 0; 
+}
