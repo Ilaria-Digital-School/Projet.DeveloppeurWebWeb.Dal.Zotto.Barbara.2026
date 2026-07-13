@@ -5,23 +5,26 @@
     box-sizing: border-box;
 }
 
-/* Page login */
-.bodyLog {
+.bodyG {
     width: 100%;
     height: 100vh;
 }
 
-.mainlog {
-    width: 400px;
-    height: 800px;
+.contenaireG {
+    width: clamp(480px, 50vw, 600px);
+    height: clamp(720px, 75vh, 850px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     margin: 0 auto;
     border-radius: 15px;
     box-shadow: 0px 5px 5px #bbbbbb;
-    display: flex;
-    flex-direction: column;  
-    align-items: center;
+    position: relative;
 
 }
+
+/* Page login */
+
 .mainlog header{
     align-self: flex-start;
     margin-left: 10px;
@@ -29,7 +32,7 @@
 
 .h1log {
     
-    font-size: 32px;
+    font-size: clamp(14px, 24px, 32px);
     font-weight: 900;
     font-family: 'Courier New', Courier, monospace;
     margin-bottom: 10px;
@@ -161,9 +164,7 @@
     font-size: 18px;
     color: black;
 }
- /* est ce smart de le foutre dans un footer ?
-.logfooter div {
-    margin: 0 auto;
+ /* Nav barre à la place du footer lorsque menu de redirection a adapter selon les dimensions
 } */
 
 /* fin page log in */
@@ -171,23 +172,7 @@
 /* Fenetre pop up */
 
 
-.Topup {
-    width: 100%;
-    height: 100vh;
-}
-.topupcont {
-    width: 400px;
-    height: 800px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin: 0 auto;
-    border-radius: 15px;
-    box-shadow: 0px 5px 5px #bbbbbb;
-    position: relative;
-   
 
-}
 .headTop {
     width: 100%;
     height: auto;    
@@ -201,10 +186,12 @@
     height: 50px;
     display: flex;
     flex-direction: row;
+    
+}
+
+.head-topup{
     position: absolute;
     top:0;
-
-
 }
 
 .head-contenaire a {
@@ -212,9 +199,9 @@
     font-size: 20px;
 }
 
-.head-contenaire h1 {
+.h1Topup {
     font-size: 24px;
-    margin: 2% 30%; /*vérifier si viable sur d'autre dimension*/
+    margin: 2% 30%; /*vérifier si viable sur d'autre dimension, align self?*/
 }
 
 .Topmain{
@@ -331,4 +318,109 @@
     position: absolute;
     left: 5%;
     bottom: 0; 
+}
+
+/*Contact */
+
+.adjustC {
+    justify-content: space-between;
+}
+.h1C {
+    font-size: 22px;
+    align-self: center;
+
+}
+
+.searchboard {
+    width: 90%;
+    height: 40px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(216, 216, 216);
+    border-radius: 5px;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 5px 5px 8px rgba(77, 77, 77, 0.1);;
+
+}
+
+.searchboard{
+    margin-top: 15px;
+    width: 90%;
+
+}
+
+.searchboard fieldset {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.searchboard input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding-left: 10px ;
+}
+.contactmain{
+    width: 100%;
+    height: 100%;
+    
+}
+.listePandB{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    margin-top: 15px ;
+}
+.listePandB ul{
+    width: 100%;
+
+}
+.listePandB li{
+    width: 45%;
+}
+
+.phonecontact {
+    overflow: scroll
+}
+
+.listeContact {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.listeContact img {
+    width: 40px;
+    height: 40px;
+    float: left;
+    margin: 5px;
+    background-color: #1f1f1f;
+    border-radius: 100%;
+    overflow: hidden;
+   
+}
+.liste-info {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-weight:700 ;
+    font-size: 18px;
+}
+
+.bank {
+    font-size: 14px;
+    color: #383838;
+    font-weight: light;
 }
